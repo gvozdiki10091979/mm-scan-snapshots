@@ -1,34 +1,34 @@
 # MM Scan Shadow Snapshot
-Generated: 2026-12-06T06:00:01Z
+Generated: 2026-12-06T12:00:01Z
 
 ## Listener Health
 - systemd status: **active**
 - MainPID: 3053496
-- Uptime: 305.0h (active since Mon 2026-11-23 12:58:26 UTC)
-- Last signal: 2026-12-06T04:07:14+0000 (#2343 ESPORTSUSDT SHORT, ongoing)
+- Uptime: 311.0h (active since Mon 2026-11-23 12:58:26 UTC)
+- Last signal: 2026-12-06T11:31:14+0000 (#2346 ESPORTSUSDT SHORT, ongoing)
 - Auto-restarts (since unit start): 12
 
-## Health 24h (window: 2026-12-05T06:00:01Z → 2026-12-06T06:00:01Z)
-- New signals: 25 (LONG 3 / SHORT 22)
+## Health 24h (window: 2026-12-05T12:00:01Z → 2026-12-06T12:00:01Z)
+- New signals: 23 (LONG 4 / SHORT 19)
 - Closed: 0 (TP 0, SL 0, SL→rev 0, Sideways 0, N/A 0)
-- Ongoing: 25
+- Ongoing: 23
 - TP rate 24h: n/a (<6 closed)
-- Listener uptime: 305.0h, restarts: 12
+- Listener uptime: 311.0h, restarts: 12
 - Last closer: 2026-12-06T03:01:11Z
-- Last backfill: 2026-12-06T05:30:03Z
-- Anomalies: listener рестартов: 12; ongoing >24h без закрытия: 2
+- Last backfill: 2026-12-06T11:30:03Z
+- Anomalies: listener рестартов: 12; ongoing >24h без закрытия: 7
 
-## Health 7d (window: 2026-11-29T06:00:01Z → 2026-12-06T06:00:01Z)
-- New signals: 114 (~16.3/day)
-- Closed: 87 (TP 66, SL 16, SL→rev 0, Sideways 5, N/A 0)
-- Ongoing: 27
-- TP rate 7d: 80.5%
+## Health 7d (window: 2026-11-29T12:00:01Z → 2026-12-06T12:00:01Z)
+- New signals: 116 (~16.6/day)
+- Closed: 86 (TP 65, SL 16, SL→rev 0, Sideways 5, N/A 0)
+- Ongoing: 30
+- TP rate 7d: 80.2%
 - Listener uptime 7d: 100.0% (continuous since unit start)
 
 ## Shadow Journal Live
-- Total signals: 2343
+- Total signals: 2346
 - Closed: 2316 (TP_clean 1215, SL_clean 794, SL→reverse 0, Sideways 307, N/A 0)
-- Ongoing (<24h): 27
+- Ongoing (<24h): 30
 - TP rate: 60.5% decided (TP/(TP+SL)) · 52.5% pointwise (excl N/A)
 
 ## Shadow Journal FULL (historical 12.05–12.06)
@@ -51,6 +51,9 @@ Generated: 2026-12-06T06:00:01Z
 ## Last 50 signals (live)
 | # | Date | Time | Ticker | Side | Финал | Conf |
 |---|------|------|--------|------|-------|------|
+| 2346 | 06.12 | 14:31 | ESPORTSUSDT | SHORT | ongoing | осторожно 75% |
+| 2345 | 06.12 | 13:00 | XVGUSDT | LONG | ongoing | осторожно 67% |
+| 2344 | 06.12 | 12:31 | ALGOUSDT | LONG | ongoing | осторожно 64% |
 | 2343 | 06.12 | 07:07 | ESPORTSUSDT | SHORT | ongoing | осторожно 60% |
 | 2342 | 06.12 | 03:31 | MEMEUSDT | SHORT | ongoing | осторожно 68% |
 | 2341 | 06.12 | 03:11 | FARTCOINUSDT | SHORT | ongoing | осторожно 66% |
@@ -98,14 +101,11 @@ Generated: 2026-12-06T06:00:01Z
 | 2299 | 04.12 | 08:02 | SAHARAUSDT | LONG | SL_clean | осторожно 68% |
 | 2298 | 04.12 | 07:08 | BNBUSDT | SHORT | TP_clean | осторожно 88% |
 | 2297 | 04.12 | 06:01 | SKUUUSDT | LONG | SL_clean | осторожно 65% |
-| 2296 | 04.12 | 05:40 | AXSUSDT | SHORT | TP_clean | осторожно 74% |
-| 2295 | 04.12 | 05:39 | ETCUSDT | SHORT | TP_clean | осторожно 60% |
-| 2294 | 04.12 | 03:05 | LDOUSDT | SHORT | TP_clean | осторожно 65% |
 
 ## Cron jobs
 - mmscan-daily-closer: next run 2026-12-07 03:00 UTC
-- mmscan-hourly-backfill: next run 2026-12-06 06:30 UTC
-- mmscan-snapshot: next run 2026-12-06 12:00 UTC
+- mmscan-hourly-backfill: next run 2026-12-06 12:30 UTC
+- mmscan-snapshot: next run 2026-12-06 18:00 UTC
 
 ## Pending items (для PM)
 - 4 REAL FLAG: ETHFI #132, TIA #137, POL #271, KERNEL #361
