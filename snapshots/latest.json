@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-09T12:00:02Z",
-  "snapshot_version": "2026-12-09T120002Z",
+  "generated_at_utc": "2026-12-09T18:00:02Z",
+  "snapshot_version": "2026-12-09T180002Z",
   "listener": {
     "status": "active",
     "main_pid": 3053496,
-    "uptime_hours": 383.0,
+    "uptime_hours": 389.0,
     "auto_restarts_since_start": 12,
     "active_since_utc": "Mon 2026-11-23 12:58:26 UTC"
   },
   "last_signal": {
-    "n": 2384,
-    "ticker": "ZHONGJIUSDT",
-    "side": "SHORT",
+    "n": 2389,
+    "ticker": "NETUSDT",
+    "side": "LONG",
     "final": "ongoing",
-    "ts_utc": "2026-12-09T09:35:15+0000",
-    "conf": "осторожно 62%"
+    "ts_utc": "2026-12-09T17:42:02+0000",
+    "conf": "осторожно 60%"
   },
   "shadow_live": {
-    "total": 2384,
+    "total": 2389,
     "closed": 2367,
-    "ongoing": 17,
+    "ongoing": 22,
     "tp_clean": 1241,
     "sl_clean": 816,
     "sl_reverse": 0,
@@ -89,6 +89,51 @@
     "lineage_note": "v17_13 frozen; shadow lineage: live с 09.06 + 12.05–09.06 через FULL backfill"
   },
   "last_50_signals": [
+    {
+      "n": 2389,
+      "date": "09.12",
+      "time": "20:42",
+      "ticker": "NETUSDT",
+      "side": "LONG",
+      "final": "ongoing",
+      "conf": "осторожно 60%"
+    },
+    {
+      "n": 2388,
+      "date": "09.12",
+      "time": "18:33",
+      "ticker": "CKBUSDT",
+      "side": "SHORT",
+      "final": "ongoing",
+      "conf": "осторожно 61%"
+    },
+    {
+      "n": 2387,
+      "date": "09.12",
+      "time": "17:02",
+      "ticker": "WETUSDT",
+      "side": "LONG",
+      "final": "ongoing",
+      "conf": "осторожно 68%"
+    },
+    {
+      "n": 2386,
+      "date": "09.12",
+      "time": "16:34",
+      "ticker": "TREEUSDT",
+      "side": "LONG",
+      "final": "ongoing",
+      "conf": "осторожно 60%"
+    },
+    {
+      "n": 2385,
+      "date": "09.12",
+      "time": "15:04",
+      "ticker": "CBRSUSDT",
+      "side": "SHORT",
+      "final": "ongoing",
+      "conf": "осторожно 63%"
+    },
     {
       "n": 2384,
       "date": "09.12",
@@ -493,73 +538,28 @@
       "side": "SHORT",
       "final": "SL_clean",
       "conf": "осторожно 72%"
-    },
-    {
-      "n": 2339,
-      "date": "06.12",
-      "time": "00:02",
-      "ticker": "CKBUSDT",
-      "side": "LONG",
-      "final": "TP_clean",
-      "conf": "осторожно 75%"
-    },
-    {
-      "n": 2338,
-      "date": "05.12",
-      "time": "23:31",
-      "ticker": "ZKUSDT",
-      "side": "SHORT",
-      "final": "SL_clean",
-      "conf": "осторожно 61%"
-    },
-    {
-      "n": 2337,
-      "date": "05.12",
-      "time": "22:32",
-      "ticker": "RIVERUSDT",
-      "side": "SHORT",
-      "final": "TP_clean",
-      "conf": "осторожно 69%"
-    },
-    {
-      "n": 2336,
-      "date": "05.12",
-      "time": "21:34",
-      "ticker": "VANAUSDT",
-      "side": "SHORT",
-      "final": "TP_clean",
-      "conf": "осторожно 66%"
-    },
-    {
-      "n": 2335,
-      "date": "05.12",
-      "time": "20:40",
-      "ticker": "PONSUSDT",
-      "side": "SHORT",
-      "final": "TP_clean",
-      "conf": "осторожно 76%"
     }
   ],
   "cron_next": {
     "mmscan-daily-closer": "2026-12-10 03:00 UTC",
-    "mmscan-hourly-backfill": "2026-12-09 12:30 UTC",
-    "mmscan-snapshot": "2026-12-09 18:00 UTC"
+    "mmscan-hourly-backfill": "2026-12-09 18:30 UTC",
+    "mmscan-snapshot": "2026-12-10 00:00 UTC"
   },
   "health_24h": {
-    "window_start_utc": "2026-12-08T12:00:02Z",
-    "window_end_utc": "2026-12-09T12:00:02Z",
-    "new_signals": 12,
+    "window_start_utc": "2026-12-08T18:00:02Z",
+    "window_end_utc": "2026-12-09T18:00:02Z",
+    "new_signals": 15,
     "closed": 0,
-    "ongoing": 12,
+    "ongoing": 15,
     "tp_clean": 0,
     "sl_clean": 0,
     "sl_reverse": 0,
     "sideways": 0,
     "na": 0,
     "tp_rate_24h_pct": null,
-    "long": 3,
-    "short": 9,
-    "listener_uptime_hours": 383.0,
+    "long": 5,
+    "short": 10,
+    "listener_uptime_hours": 389.0,
     "listener_restarts": 12,
     "cron": {
       "daily_closer": {
@@ -567,31 +567,31 @@
         "last_line": "Лог: /root/mm-scan-trading-system/data/shadow/logs/closer.log"
       },
       "hourly_backfill": {
-        "last_run_utc": "2026-12-09T11:30:02Z",
+        "last_run_utc": "2026-12-09T17:30:03Z",
         "last_line": "Журнал: /root/mm-scan-trading-system/data/shadow/shadow_journal.xlsx  | лог: /root/mm-scan-trading-system/data/shadow/logs/backfill.log"
       },
       "snapshot": {
-        "last_run_utc": "2026-12-09T12:00:02Z"
+        "last_run_utc": "2026-12-09T18:00:02Z"
       }
     },
     "anomalies": [
       "listener рестартов: 12",
-      "ongoing >24h без закрытия: 5"
+      "ongoing >24h без закрытия: 7"
     ]
   },
   "health_7d": {
-    "window_start_utc": "2026-12-02T12:00:02Z",
-    "window_end_utc": "2026-12-09T12:00:02Z",
-    "new_signals": 114,
-    "closed": 97,
-    "ongoing": 17,
-    "tp_clean": 58,
+    "window_start_utc": "2026-12-02T18:00:02Z",
+    "window_end_utc": "2026-12-09T18:00:02Z",
+    "new_signals": 117,
+    "closed": 95,
+    "ongoing": 22,
+    "tp_clean": 56,
     "sl_clean": 32,
     "sl_reverse": 0,
     "sideways": 7,
     "na": 0,
-    "tp_rate_7d_pct": 64.4,
-    "avg_signals_per_day": 16.3,
+    "tp_rate_7d_pct": 63.6,
+    "avg_signals_per_day": 16.7,
     "listener_uptime_7d_pct": 100.0
   }
 }
