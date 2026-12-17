@@ -1,34 +1,34 @@
 # MM Scan Shadow Snapshot
-Generated: 2026-12-17T06:00:01Z
+Generated: 2026-12-17T12:00:02Z
 
 ## Listener Health
 - systemd status: **active**
 - MainPID: 3053496
-- Uptime: 569.0h (active since Mon 2026-11-23 12:58:26 UTC)
-- Last signal: 2026-12-17T04:00:43+0000 (#2487 NOTUSDT LONG, ongoing)
+- Uptime: 575.0h (active since Mon 2026-11-23 12:58:26 UTC)
+- Last signal: 2026-12-17T10:31:27+0000 (#2488 LSKUSDT LONG, ongoing)
 - Auto-restarts (since unit start): 12
 
-## Health 24h (window: 2026-12-16T06:00:01Z → 2026-12-17T06:00:01Z)
-- New signals: 15 (LONG 10 / SHORT 5)
+## Health 24h (window: 2026-12-16T12:00:02Z → 2026-12-17T12:00:02Z)
+- New signals: 12 (LONG 8 / SHORT 4)
 - Closed: 0 (TP 0, SL 0, SL→rev 0, Sideways 0, N/A 0)
-- Ongoing: 15
+- Ongoing: 12
 - TP rate 24h: n/a (<6 closed)
-- Listener uptime: 569.0h, restarts: 12
+- Listener uptime: 575.0h, restarts: 12
 - Last closer: 2026-12-17T03:00:50Z
-- Last backfill: 2026-12-17T05:30:03Z
-- Anomalies: listener рестартов: 12
+- Last backfill: 2026-12-17T11:30:03Z
+- Anomalies: listener рестартов: 12; ongoing >24h без закрытия: 4
 
-## Health 7d (window: 2026-12-10T06:00:01Z → 2026-12-17T06:00:01Z)
-- New signals: 88 (~12.6/day)
-- Closed: 73 (TP 35, SL 23, SL→rev 0, Sideways 15, N/A 0)
-- Ongoing: 15
-- TP rate 7d: 60.3%
+## Health 7d (window: 2026-12-10T12:00:02Z → 2026-12-17T12:00:02Z)
+- New signals: 87 (~12.4/day)
+- Closed: 71 (TP 33, SL 23, SL→rev 0, Sideways 15, N/A 0)
+- Ongoing: 16
+- TP rate 7d: 58.9%
 - Listener uptime 7d: 100.0% (continuous since unit start)
 
 ## Shadow Journal Live
-- Total signals: 2487
+- Total signals: 2488
 - Closed: 2472 (TP_clean 1291, SL_clean 852, SL→reverse 0, Sideways 329, N/A 0)
-- Ongoing (<24h): 15
+- Ongoing (<24h): 16
 - TP rate: 60.2% decided (TP/(TP+SL)) · 52.2% pointwise (excl N/A)
 
 ## Shadow Journal FULL (historical 12.05–12.06)
@@ -51,6 +51,7 @@ Generated: 2026-12-17T06:00:01Z
 ## Last 50 signals (live)
 | # | Date | Time | Ticker | Side | Финал | Conf |
 |---|------|------|--------|------|-------|------|
+| 2488 | 17.12 | 13:31 | LSKUSDT | LONG | ongoing | осторожно 69% |
 | 2487 | 17.12 | 07:00 | NOTUSDT | LONG | ongoing | осторожно 65% |
 | 2486 | 17.12 | 06:31 | LUMIAUSDT | SHORT | ongoing | осторожно 62% |
 | 2485 | 17.12 | 04:31 | BANKUSDT | LONG | ongoing | осторожно 64% |
@@ -100,12 +101,11 @@ Generated: 2026-12-17T06:00:01Z
 | 2441 | 13.12 | 11:03 | UBUSDT | SHORT | TP_clean | осторожно 72% |
 | 2440 | 13.12 | 08:34 | KAIAUSDT | LONG | TP_clean | осторожно 61% |
 | 2439 | 13.12 | 07:01 | DYMUSDT | LONG | TP_clean | осторожно 82% |
-| 2438 | 13.12 | 04:34 | 1000000MOGUSDT | SHORT | SL_clean | осторожно 67% |
 
 ## Cron jobs
 - mmscan-daily-closer: next run 2026-12-18 03:00 UTC
-- mmscan-hourly-backfill: next run 2026-12-17 06:30 UTC
-- mmscan-snapshot: next run 2026-12-17 12:00 UTC
+- mmscan-hourly-backfill: next run 2026-12-17 12:30 UTC
+- mmscan-snapshot: next run 2026-12-17 18:00 UTC
 
 ## Pending items (для PM)
 - 4 REAL FLAG: ETHFI #132, TIA #137, POL #271, KERNEL #361
