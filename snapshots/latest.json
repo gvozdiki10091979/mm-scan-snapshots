@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-20T12:00:01Z",
-  "snapshot_version": "2026-12-20T120001Z",
+  "generated_at_utc": "2026-12-20T18:00:02Z",
+  "snapshot_version": "2026-12-20T180002Z",
   "listener": {
     "status": "active",
     "main_pid": 3053496,
-    "uptime_hours": 647.0,
+    "uptime_hours": 653.0,
     "auto_restarts_since_start": 12,
     "active_since_utc": "Mon 2026-11-23 12:58:26 UTC"
   },
@@ -542,24 +542,24 @@
   ],
   "cron_next": {
     "mmscan-daily-closer": "2026-12-21 03:00 UTC",
-    "mmscan-hourly-backfill": "2026-12-20 12:30 UTC",
-    "mmscan-snapshot": "2026-12-20 18:00 UTC"
+    "mmscan-hourly-backfill": "2026-12-20 18:30 UTC",
+    "mmscan-snapshot": "2026-12-21 00:00 UTC"
   },
   "health_24h": {
-    "window_start_utc": "2026-12-19T12:00:01Z",
-    "window_end_utc": "2026-12-20T12:00:01Z",
-    "new_signals": 9,
+    "window_start_utc": "2026-12-19T18:00:02Z",
+    "window_end_utc": "2026-12-20T18:00:02Z",
+    "new_signals": 6,
     "closed": 0,
-    "ongoing": 9,
+    "ongoing": 6,
     "tp_clean": 0,
     "sl_clean": 0,
     "sl_reverse": 0,
     "sideways": 0,
     "na": 0,
     "tp_rate_24h_pct": null,
-    "long": 3,
-    "short": 6,
-    "listener_uptime_hours": 647.0,
+    "long": 2,
+    "short": 4,
+    "listener_uptime_hours": 653.0,
     "listener_restarts": 12,
     "cron": {
       "daily_closer": {
@@ -567,20 +567,21 @@
         "last_line": "Лог: /root/mm-scan-trading-system/data/shadow/logs/closer.log"
       },
       "hourly_backfill": {
-        "last_run_utc": "2026-12-20T11:30:03Z",
+        "last_run_utc": "2026-12-20T17:30:03Z",
         "last_line": "Журнал: /root/mm-scan-trading-system/data/shadow/shadow_journal.xlsx  | лог: /root/mm-scan-trading-system/data/shadow/logs/backfill.log"
       },
       "snapshot": {
-        "last_run_utc": "2026-12-20T12:00:01Z"
+        "last_run_utc": "2026-12-20T18:00:02Z"
       }
     },
     "anomalies": [
-      "listener рестартов: 12"
+      "listener рестартов: 12",
+      "ongoing >24h без закрытия: 3"
     ]
   },
   "health_7d": {
-    "window_start_utc": "2026-12-13T12:00:01Z",
-    "window_end_utc": "2026-12-20T12:00:01Z",
+    "window_start_utc": "2026-12-13T18:00:02Z",
+    "window_end_utc": "2026-12-20T18:00:02Z",
     "new_signals": 71,
     "closed": 62,
     "ongoing": 9,

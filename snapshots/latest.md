@@ -1,24 +1,24 @@
 # MM Scan Shadow Snapshot
-Generated: 2026-12-20T12:00:01Z
+Generated: 2026-12-20T18:00:02Z
 
 ## Listener Health
 - systemd status: **active**
 - MainPID: 3053496
-- Uptime: 647.0h (active since Mon 2026-11-23 12:58:26 UTC)
+- Uptime: 653.0h (active since Mon 2026-11-23 12:58:26 UTC)
 - Last signal: 2026-12-20T11:32:50+0000 (#2512 NOTUSDT SHORT, ongoing)
 - Auto-restarts (since unit start): 12
 
-## Health 24h (window: 2026-12-19T12:00:01Z → 2026-12-20T12:00:01Z)
-- New signals: 9 (LONG 3 / SHORT 6)
+## Health 24h (window: 2026-12-19T18:00:02Z → 2026-12-20T18:00:02Z)
+- New signals: 6 (LONG 2 / SHORT 4)
 - Closed: 0 (TP 0, SL 0, SL→rev 0, Sideways 0, N/A 0)
-- Ongoing: 9
+- Ongoing: 6
 - TP rate 24h: n/a (<6 closed)
-- Listener uptime: 647.0h, restarts: 12
+- Listener uptime: 653.0h, restarts: 12
 - Last closer: 2026-12-20T03:00:28Z
-- Last backfill: 2026-12-20T11:30:03Z
-- Anomalies: listener рестартов: 12
+- Last backfill: 2026-12-20T17:30:03Z
+- Anomalies: listener рестартов: 12; ongoing >24h без закрытия: 3
 
-## Health 7d (window: 2026-12-13T12:00:01Z → 2026-12-20T12:00:01Z)
+## Health 7d (window: 2026-12-13T18:00:02Z → 2026-12-20T18:00:02Z)
 - New signals: 71 (~10.1/day)
 - Closed: 62 (TP 34, SL 15, SL→rev 0, Sideways 13, N/A 0)
 - Ongoing: 9
@@ -104,8 +104,8 @@ Generated: 2026-12-20T12:00:01Z
 
 ## Cron jobs
 - mmscan-daily-closer: next run 2026-12-21 03:00 UTC
-- mmscan-hourly-backfill: next run 2026-12-20 12:30 UTC
-- mmscan-snapshot: next run 2026-12-20 18:00 UTC
+- mmscan-hourly-backfill: next run 2026-12-20 18:30 UTC
+- mmscan-snapshot: next run 2026-12-21 00:00 UTC
 
 ## Pending items (для PM)
 - 4 REAL FLAG: ETHFI #132, TIA #137, POL #271, KERNEL #361
