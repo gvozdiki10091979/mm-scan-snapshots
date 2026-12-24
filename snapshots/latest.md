@@ -1,35 +1,35 @@
 # MM Scan Shadow Snapshot
-Generated: 2026-12-24T00:00:01Z
+Generated: 2026-12-24T06:00:01Z
 
 ## Listener Health
 - systemd status: **active**
 - MainPID: 3053496
-- Uptime: 731.0h (active since Mon 2026-11-23 12:58:26 UTC)
-- Last signal: 2026-12-23T19:32:49+0000 (#2559 DIAUSDT LONG, ongoing)
+- Uptime: 737.0h (active since Mon 2026-11-23 12:58:26 UTC)
+- Last signal: 2026-12-24T00:01:38+0000 (#2560 GPROUSDT LONG, ongoing)
 - Auto-restarts (since unit start): 12
 
-## Health 24h (window: 2026-12-23T00:00:01Z → 2026-12-24T00:00:01Z)
-- New signals: 15 (LONG 10 / SHORT 5)
+## Health 24h (window: 2026-12-23T06:00:01Z → 2026-12-24T06:00:01Z)
+- New signals: 13 (LONG 10 / SHORT 3)
 - Closed: 0 (TP 0, SL 0, SL→rev 0, Sideways 0, N/A 0)
-- Ongoing: 15
+- Ongoing: 13
 - TP rate 24h: n/a (<6 closed)
-- Listener uptime: 731.0h, restarts: 12
-- Last closer: 2026-12-23T03:00:43Z
-- Last backfill: 2026-12-23T23:30:03Z
-- Anomalies: listener рестартов: 12; ongoing >24h без закрытия: 17
+- Listener uptime: 737.0h, restarts: 12
+- Last closer: 2026-12-24T03:00:54Z
+- Last backfill: 2026-12-24T05:30:03Z
+- Anomalies: listener рестартов: 12; ongoing >24h без закрытия: 3
 
-## Health 7d (window: 2026-12-17T00:00:01Z → 2026-12-24T00:00:01Z)
-- New signals: 75 (~10.7/day)
-- Closed: 43 (TP 25, SL 10, SL→rev 0, Sideways 8, N/A 0)
-- Ongoing: 32
-- TP rate 7d: 71.4%
+## Health 7d (window: 2026-12-17T06:00:01Z → 2026-12-24T06:00:01Z)
+- New signals: 73 (~10.4/day)
+- Closed: 57 (TP 32, SL 13, SL→rev 0, Sideways 12, N/A 0)
+- Ongoing: 16
+- TP rate 7d: 71.1%
 - Listener uptime 7d: 100.0% (continuous since unit start)
 
 ## Shadow Journal Live
-- Total signals: 2559
-- Closed: 2527 (TP_clean 1322, SL_clean 866, SL→reverse 0, Sideways 339, N/A 0)
-- Ongoing (<24h): 32
-- TP rate: 60.4% decided (TP/(TP+SL)) · 52.3% pointwise (excl N/A)
+- Total signals: 2560
+- Closed: 2544 (TP_clean 1331, SL_clean 870, SL→reverse 0, Sideways 343, N/A 0)
+- Ongoing (<24h): 16
+- TP rate: 60.5% decided (TP/(TP+SL)) · 52.3% pointwise (excl N/A)
 
 ## Shadow Journal FULL (historical 12.05–12.06)
 - Total: 761
@@ -51,6 +51,7 @@ Generated: 2026-12-24T00:00:01Z
 ## Last 50 signals (live)
 | # | Date | Time | Ticker | Side | Финал | Conf |
 |---|------|------|--------|------|-------|------|
+| 2560 | 24.12 | 03:01 | GPROUSDT | LONG | ongoing | осторожно 61% |
 | 2559 | 23.12 | 22:32 | DIAUSDT | LONG | ongoing | осторожно 65% |
 | 2558 | 23.12 | 21:31 | CRMLUSDT | LONG | ongoing | осторожно 73% |
 | 2557 | 23.12 | 21:01 | OUSDT | SHORT | ongoing | осторожно 71% |
@@ -66,23 +67,23 @@ Generated: 2026-12-24T00:00:01Z
 | 2547 | 23.12 | 08:38 | XRPUSDT | LONG | ongoing | осторожно 70% |
 | 2546 | 23.12 | 08:02 | BEUSDT | SHORT | ongoing | осторожно 70% |
 | 2545 | 23.12 | 06:10 | NATGASUSDT | SHORT | ongoing | осторожно 61% |
-| 2544 | 23.12 | 02:37 | MRVLUSDT | SHORT | ongoing | осторожно 71% |
-| 2543 | 22.12 | 23:39 | STRCUSDT | LONG | ongoing | осторожно 63% |
-| 2542 | 22.12 | 22:41 | LITEUSDT | SHORT | ongoing | осторожно 61% |
-| 2541 | 22.12 | 22:31 | BANKUSDT | LONG | ongoing | осторожно 60% |
-| 2540 | 22.12 | 22:04 | ETCUSDT | SHORT | ongoing | осторожно 62% |
-| 2539 | 22.12 | 21:10 | AVGOUSDT | SHORT | ongoing | осторожно 66% |
-| 2538 | 22.12 | 20:09 | RIVERUSDT | SHORT | ongoing | осторожно 62% |
-| 2537 | 22.12 | 18:36 | CFGUSDT | LONG | ongoing | осторожно 63% |
-| 2536 | 22.12 | 17:31 | MEMEUSDT | LONG | ongoing | осторожно 60% |
-| 2535 | 22.12 | 17:06 | APTUSDT | SHORT | ongoing | осторожно 62% |
-| 2534 | 22.12 | 16:35 | ZKCUSDT | LONG | ongoing | осторожно 63% |
-| 2533 | 22.12 | 12:39 | SAMSUNGUSDT | LONG | ongoing | осторожно 66% |
-| 2532 | 22.12 | 11:31 | PHAUSDT | LONG | ongoing | осторожно 71% |
-| 2531 | 22.12 | 11:02 | ADAUSDT | SHORT | ongoing | осторожно 60% |
-| 2530 | 22.12 | 08:33 | WLFIUSDT | SHORT | ongoing | осторожно 63% |
-| 2529 | 22.12 | 07:01 | ANUUUSDT | SHORT | ongoing | осторожно 83% |
-| 2528 | 22.12 | 06:10 | BEUSDT | SHORT | ongoing | осторожно 79% |
+| 2544 | 23.12 | 02:37 | MRVLUSDT | SHORT | Sideways | осторожно 71% |
+| 2543 | 22.12 | 23:39 | STRCUSDT | LONG | Sideways | осторожно 63% |
+| 2542 | 22.12 | 22:41 | LITEUSDT | SHORT | Sideways | осторожно 61% |
+| 2541 | 22.12 | 22:31 | BANKUSDT | LONG | TP_clean | осторожно 60% |
+| 2540 | 22.12 | 22:04 | ETCUSDT | SHORT | SL_clean | осторожно 62% |
+| 2539 | 22.12 | 21:10 | AVGOUSDT | SHORT | Sideways | осторожно 66% |
+| 2538 | 22.12 | 20:09 | RIVERUSDT | SHORT | SL_clean | осторожно 62% |
+| 2537 | 22.12 | 18:36 | CFGUSDT | LONG | TP_clean | осторожно 63% |
+| 2536 | 22.12 | 17:31 | MEMEUSDT | LONG | TP_clean | осторожно 60% |
+| 2535 | 22.12 | 17:06 | APTUSDT | SHORT | SL_clean | осторожно 62% |
+| 2534 | 22.12 | 16:35 | ZKCUSDT | LONG | TP_clean | осторожно 63% |
+| 2533 | 22.12 | 12:39 | SAMSUNGUSDT | LONG | TP_clean | осторожно 66% |
+| 2532 | 22.12 | 11:31 | PHAUSDT | LONG | TP_clean | осторожно 71% |
+| 2531 | 22.12 | 11:02 | ADAUSDT | SHORT | SL_clean | осторожно 60% |
+| 2530 | 22.12 | 08:33 | WLFIUSDT | SHORT | TP_clean | осторожно 63% |
+| 2529 | 22.12 | 07:01 | ANUUUSDT | SHORT | TP_clean | осторожно 83% |
+| 2528 | 22.12 | 06:10 | BEUSDT | SHORT | TP_clean | осторожно 79% |
 | 2527 | 22.12 | 04:38 | XRPUSDT | SHORT | SL_clean | осторожно 76% |
 | 2526 | 22.12 | 04:05 | SOLUSDT | SHORT | SL_clean | осторожно 70% |
 | 2525 | 21.12 | 20:36 | SOLUSDT | SHORT | Sideways | осторожно 69% |
@@ -100,12 +101,11 @@ Generated: 2026-12-24T00:00:01Z
 | 2513 | 20.12 | 21:05 | MMTUSDT | SHORT | TP_clean | осторожно 61% |
 | 2512 | 20.12 | 14:32 | NOTUSDT | SHORT | TP_clean | осторожно 65% |
 | 2511 | 20.12 | 11:06 | TRUMPUSDT | SHORT | TP_clean | осторожно 62% |
-| 2510 | 20.12 | 10:02 | WOOUSDT | SHORT | TP_clean | осторожно 62% |
 
 ## Cron jobs
-- mmscan-daily-closer: next run 2026-12-24 03:00 UTC
-- mmscan-hourly-backfill: next run 2026-12-24 00:30 UTC
-- mmscan-snapshot: next run 2026-12-24 06:00 UTC
+- mmscan-daily-closer: next run 2026-12-25 03:00 UTC
+- mmscan-hourly-backfill: next run 2026-12-24 06:30 UTC
+- mmscan-snapshot: next run 2026-12-24 12:00 UTC
 
 ## Pending items (для PM)
 - 4 REAL FLAG: ETHFI #132, TIA #137, POL #271, KERNEL #361
