@@ -1,28 +1,28 @@
 # MM Scan Shadow Snapshot
-Generated: 2026-12-27T06:00:01Z
+Generated: 2026-12-27T12:00:01Z
 
 ## Listener Health
 - systemd status: **active**
 - MainPID: 3053496
-- Uptime: 809.0h (active since Mon 2026-11-23 12:58:26 UTC)
+- Uptime: 815.0h (active since Mon 2026-11-23 12:58:26 UTC)
 - Last signal: 2026-12-26T21:32:04+0000 (#2586 GALAUSDT SHORT, ongoing)
 - Auto-restarts (since unit start): 12
 
-## Health 24h (window: 2026-12-26T06:00:01Z → 2026-12-27T06:00:01Z)
-- New signals: 9 (LONG 7 / SHORT 2)
+## Health 24h (window: 2026-12-26T12:00:01Z → 2026-12-27T12:00:01Z)
+- New signals: 4 (LONG 2 / SHORT 2)
 - Closed: 0 (TP 0, SL 0, SL→rev 0, Sideways 0, N/A 0)
-- Ongoing: 9
+- Ongoing: 4
 - TP rate 24h: n/a (<6 closed)
-- Listener uptime: 809.0h, restarts: 12
+- Listener uptime: 815.0h, restarts: 12
 - Last closer: 2026-12-27T03:00:34Z
-- Last backfill: 2026-12-27T05:30:03Z
-- Anomalies: listener рестартов: 12
+- Last backfill: 2026-12-27T11:30:02Z
+- Anomalies: listener рестартов: 12; ongoing >24h без закрытия: 5
 
-## Health 7d (window: 2026-12-20T06:00:01Z → 2026-12-27T06:00:01Z)
-- New signals: 77 (~11.0/day)
-- Closed: 68 (TP 33, SL 18, SL→rev 0, Sideways 17, N/A 0)
+## Health 7d (window: 2026-12-20T12:00:01Z → 2026-12-27T12:00:01Z)
+- New signals: 74 (~10.6/day)
+- Closed: 65 (TP 30, SL 18, SL→rev 0, Sideways 17, N/A 0)
 - Ongoing: 9
-- TP rate 7d: 64.7%
+- TP rate 7d: 62.5%
 - Listener uptime 7d: 100.0% (continuous since unit start)
 
 ## Shadow Journal Live
@@ -104,8 +104,8 @@ Generated: 2026-12-27T06:00:01Z
 
 ## Cron jobs
 - mmscan-daily-closer: next run 2026-12-28 03:00 UTC
-- mmscan-hourly-backfill: next run 2026-12-27 06:30 UTC
-- mmscan-snapshot: next run 2026-12-27 12:00 UTC
+- mmscan-hourly-backfill: next run 2026-12-27 12:30 UTC
+- mmscan-snapshot: next run 2026-12-27 18:00 UTC
 
 ## Pending items (для PM)
 - 4 REAL FLAG: ETHFI #132, TIA #137, POL #271, KERNEL #361
