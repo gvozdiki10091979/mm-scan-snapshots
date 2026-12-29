@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-29T12:00:01Z",
-  "snapshot_version": "2026-12-29T120001Z",
+  "generated_at_utc": "2026-12-29T18:00:01Z",
+  "snapshot_version": "2026-12-29T180001Z",
   "listener": {
     "status": "active",
     "main_pid": 3053496,
-    "uptime_hours": 863.0,
+    "uptime_hours": 869.0,
     "auto_restarts_since_start": 12,
     "active_since_utc": "Mon 2026-11-23 12:58:26 UTC"
   },
   "last_signal": {
-    "n": 2599,
-    "ticker": "TAOUSDT",
+    "n": 2601,
+    "ticker": "SAHARAUSDT",
     "side": "SHORT",
     "final": "ongoing",
-    "ts_utc": "2026-12-29T10:03:01+0000",
-    "conf": "осторожно 69%"
+    "ts_utc": "2026-12-29T16:05:38+0000",
+    "conf": "осторожно 71%"
   },
   "shadow_live": {
-    "total": 2599,
+    "total": 2601,
     "closed": 2588,
-    "ongoing": 11,
+    "ongoing": 13,
     "tp_clean": 1345,
     "sl_clean": 886,
     "sl_reverse": 0,
@@ -89,6 +89,24 @@
     "lineage_note": "v17_13 frozen; shadow lineage: live с 09.06 + 12.05–09.06 через FULL backfill"
   },
   "last_50_signals": [
+    {
+      "n": 2601,
+      "date": "29.12",
+      "time": "19:05",
+      "ticker": "SAHARAUSDT",
+      "side": "SHORT",
+      "final": "ongoing",
+      "conf": "осторожно 71%"
+    },
+    {
+      "n": 2600,
+      "date": "29.12",
+      "time": "18:31",
+      "ticker": "BARDUSDT",
+      "side": "LONG",
+      "final": "ongoing",
+      "conf": "осторожно 67%"
+    },
     {
       "n": 2599,
       "date": "29.12",
@@ -520,34 +538,16 @@
       "side": "LONG",
       "final": "Sideways",
       "conf": "осторожно 65%"
-    },
-    {
-      "n": 2551,
-      "date": "23.12",
-      "time": "10:40",
-      "ticker": "ZHIPUUSDT",
-      "side": "SHORT",
-      "final": "SL_clean",
-      "conf": "осторожно 63%"
-    },
-    {
-      "n": 2550,
-      "date": "23.12",
-      "time": "10:36",
-      "ticker": "CCUSDT",
-      "side": "LONG",
-      "final": "TP_clean",
-      "conf": "осторожно 62%"
     }
   ],
   "cron_next": {
     "mmscan-daily-closer": "2026-12-30 03:00 UTC",
-    "mmscan-hourly-backfill": "2026-12-29 12:30 UTC",
-    "mmscan-snapshot": "2026-12-29 18:00 UTC"
+    "mmscan-hourly-backfill": "2026-12-29 18:30 UTC",
+    "mmscan-snapshot": "2026-12-30 00:00 UTC"
   },
   "health_24h": {
-    "window_start_utc": "2026-12-28T12:00:01Z",
-    "window_end_utc": "2026-12-29T12:00:01Z",
+    "window_start_utc": "2026-12-28T18:00:01Z",
+    "window_end_utc": "2026-12-29T18:00:01Z",
     "new_signals": 9,
     "closed": 0,
     "ongoing": 9,
@@ -557,9 +557,9 @@
     "sideways": 0,
     "na": 0,
     "tp_rate_24h_pct": null,
-    "long": 2,
-    "short": 7,
-    "listener_uptime_hours": 863.0,
+    "long": 3,
+    "short": 6,
+    "listener_uptime_hours": 869.0,
     "listener_restarts": 12,
     "cron": {
       "daily_closer": {
@@ -567,31 +567,31 @@
         "last_line": "Лог: /root/mm-scan-trading-system/data/shadow/logs/closer.log"
       },
       "hourly_backfill": {
-        "last_run_utc": "2026-12-29T11:30:02Z",
+        "last_run_utc": "2026-12-29T17:30:03Z",
         "last_line": "Журнал: /root/mm-scan-trading-system/data/shadow/shadow_journal.xlsx  | лог: /root/mm-scan-trading-system/data/shadow/logs/backfill.log"
       },
       "snapshot": {
-        "last_run_utc": "2026-12-29T12:00:01Z"
+        "last_run_utc": "2026-12-29T18:00:01Z"
       }
     },
     "anomalies": [
       "listener рестартов: 12",
-      "ongoing >24h без закрытия: 2"
+      "ongoing >24h без закрытия: 4"
     ]
   },
   "health_7d": {
-    "window_start_utc": "2026-12-22T12:00:01Z",
-    "window_end_utc": "2026-12-29T12:00:01Z",
-    "new_signals": 66,
-    "closed": 55,
-    "ongoing": 11,
-    "tp_clean": 18,
-    "sl_clean": 19,
+    "window_start_utc": "2026-12-22T18:00:01Z",
+    "window_end_utc": "2026-12-29T18:00:01Z",
+    "new_signals": 63,
+    "closed": 50,
+    "ongoing": 13,
+    "tp_clean": 15,
+    "sl_clean": 17,
     "sl_reverse": 0,
     "sideways": 18,
     "na": 0,
-    "tp_rate_7d_pct": 48.6,
-    "avg_signals_per_day": 9.4,
+    "tp_rate_7d_pct": 46.9,
+    "avg_signals_per_day": 9.0,
     "listener_uptime_7d_pct": 100.0
   }
 }
