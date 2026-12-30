@@ -1,34 +1,34 @@
 # MM Scan Shadow Snapshot
-Generated: 2026-12-30T06:00:01Z
+Generated: 2026-12-30T12:00:02Z
 
 ## Listener Health
 - systemd status: **active**
 - MainPID: 3053496
-- Uptime: 881.0h (active since Mon 2026-11-23 12:58:26 UTC)
-- Last signal: 2026-12-30T05:33:23+0000 (#2613 AAOIUSDT LONG, ongoing)
+- Uptime: 887.0h (active since Mon 2026-11-23 12:58:26 UTC)
+- Last signal: 2026-12-30T11:04:21+0000 (#2617 HYPEUSDT SHORT, ongoing)
 - Auto-restarts (since unit start): 12
 
-## Health 24h (window: 2026-12-29T06:00:01Z → 2026-12-30T06:00:01Z)
-- New signals: 16 (LONG 6 / SHORT 10)
+## Health 24h (window: 2026-12-29T12:00:02Z → 2026-12-30T12:00:02Z)
+- New signals: 18 (LONG 7 / SHORT 11)
 - Closed: 0 (TP 0, SL 0, SL→rev 0, Sideways 0, N/A 0)
-- Ongoing: 16
+- Ongoing: 18
 - TP rate 24h: n/a (<6 closed)
-- Listener uptime: 881.0h, restarts: 12
+- Listener uptime: 887.0h, restarts: 12
 - Last closer: 2026-12-30T03:00:36Z
-- Last backfill: 2026-12-30T05:30:03Z
-- Anomalies: listener рестартов: 12; ongoing >24h без закрытия: 1
+- Last backfill: 2026-12-30T11:30:02Z
+- Anomalies: listener рестартов: 12; ongoing >24h без закрытия: 3
 
-## Health 7d (window: 2026-12-23T06:00:01Z → 2026-12-30T06:00:01Z)
-- New signals: 66 (~9.4/day)
-- Closed: 49 (TP 15, SL 19, SL→rev 0, Sideways 15, N/A 0)
-- Ongoing: 17
-- TP rate 7d: 44.1%
+## Health 7d (window: 2026-12-23T12:00:02Z → 2026-12-30T12:00:02Z)
+- New signals: 65 (~9.3/day)
+- Closed: 44 (TP 14, SL 17, SL→rev 0, Sideways 13, N/A 0)
+- Ongoing: 21
+- TP rate 7d: 45.2%
 - Listener uptime 7d: 100.0% (continuous since unit start)
 
 ## Shadow Journal Live
-- Total signals: 2613
+- Total signals: 2617
 - Closed: 2596 (TP_clean 1347, SL_clean 890, SL→reverse 0, Sideways 359, N/A 0)
-- Ongoing (<24h): 17
+- Ongoing (<24h): 21
 - TP rate: 60.2% decided (TP/(TP+SL)) · 51.9% pointwise (excl N/A)
 
 ## Shadow Journal FULL (historical 12.05–12.06)
@@ -51,6 +51,10 @@ Generated: 2026-12-30T06:00:01Z
 ## Last 50 signals (live)
 | # | Date | Time | Ticker | Side | Финал | Conf |
 |---|------|------|--------|------|-------|------|
+| 2617 | 30.12 | 14:04 | HYPEUSDT | SHORT | ongoing | осторожно 74% |
+| 2616 | 30.12 | 11:31 | PIEVERSEUSDT | LONG | ongoing | осторожно 65% |
+| 2615 | 30.12 | 11:30 | YBUSDT | LONG | ongoing | осторожно 68% |
+| 2614 | 30.12 | 11:06 | SOXSUSDT | SHORT | ongoing | осторожно 67% |
 | 2613 | 30.12 | 08:33 | AAOIUSDT | LONG | ongoing | осторожно 64% |
 | 2612 | 30.12 | 07:37 | ZHONGJIUSDT | SHORT | ongoing | осторожно 65% |
 | 2611 | 30.12 | 07:32 | CATIUSDT | SHORT | ongoing | осторожно 70% |
@@ -97,15 +101,11 @@ Generated: 2026-12-30T06:00:01Z
 | 2570 | 25.12 | 01:30 | USELESSUSDT | LONG | TP_clean | осторожно 67% |
 | 2569 | 24.12 | 23:34 | NVDLUSDT | LONG | Sideways | осторожно 61% |
 | 2568 | 24.12 | 22:05 | NATGASUSDT | SHORT | Sideways | осторожно 63% |
-| 2567 | 24.12 | 21:34 | SOXSUSDT | LONG | Sideways | осторожно 62% |
-| 2566 | 24.12 | 21:04 | ANDDUSDT | SHORT | Sideways | осторожно 74% |
-| 2565 | 24.12 | 20:03 | SOXSUSDT | SHORT | SL_clean | осторожно 68% |
-| 2564 | 24.12 | 16:02 | ZILUSDT | LONG | TP_clean | осторожно 70% |
 
 ## Cron jobs
 - mmscan-daily-closer: next run 2026-12-31 03:00 UTC
-- mmscan-hourly-backfill: next run 2026-12-30 06:30 UTC
-- mmscan-snapshot: next run 2026-12-30 12:00 UTC
+- mmscan-hourly-backfill: next run 2026-12-30 12:30 UTC
+- mmscan-snapshot: next run 2026-12-30 18:00 UTC
 
 ## Pending items (для PM)
 - 4 REAL FLAG: ETHFI #132, TIA #137, POL #271, KERNEL #361
