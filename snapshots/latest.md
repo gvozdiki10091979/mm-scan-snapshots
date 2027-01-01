@@ -1,34 +1,34 @@
 # MM Scan Shadow Snapshot
-Generated: 2027-01-01T06:00:01Z
+Generated: 2027-01-01T12:00:02Z
 
 ## Listener Health
 - systemd status: **active**
 - MainPID: 3053496
-- Uptime: 929.0h (active since Mon 2026-11-23 12:58:26 UTC)
-- Last signal: 2027-01-01T05:06:57+0000 (#2644 QNTUSDT SHORT, ongoing)
+- Uptime: 935.0h (active since Mon 2026-11-23 12:58:26 UTC)
+- Last signal: 2027-01-01T11:34:18+0000 (#2650 INJUSDT LONG, ongoing)
 - Auto-restarts (since unit start): 12
 
-## Health 24h (window: 2026-12-31T06:00:01Z → 2027-01-01T06:00:01Z)
-- New signals: 18 (LONG 5 / SHORT 13)
+## Health 24h (window: 2026-12-31T12:00:02Z → 2027-01-01T12:00:02Z)
+- New signals: 21 (LONG 7 / SHORT 14)
 - Closed: 0 (TP 0, SL 0, SL→rev 0, Sideways 0, N/A 0)
-- Ongoing: 18
+- Ongoing: 21
 - TP rate 24h: n/a (<6 closed)
-- Listener uptime: 929.0h, restarts: 12
+- Listener uptime: 935.0h, restarts: 12
 - Last closer: 2027-01-01T03:01:14Z
-- Last backfill: 2027-01-01T05:30:02Z
-- Anomalies: listener рестартов: 12
+- Last backfill: 2027-01-01T11:30:03Z
+- Anomalies: listener рестартов: 12; ongoing >24h без закрытия: 3
 
-## Health 7d (window: 2026-12-25T06:00:01Z → 2027-01-01T06:00:01Z)
-- New signals: 72 (~10.3/day)
+## Health 7d (window: 2026-12-25T12:00:02Z → 2027-01-01T12:00:02Z)
+- New signals: 78 (~11.1/day)
 - Closed: 54 (TP 16, SL 25, SL→rev 0, Sideways 13, N/A 0)
-- Ongoing: 18
+- Ongoing: 24
 - TP rate 7d: 39.0%
 - Listener uptime 7d: 100.0% (continuous since unit start)
 
 ## Shadow Journal Live
-- Total signals: 2644
+- Total signals: 2650
 - Closed: 2626 (TP_clean 1358, SL_clean 904, SL→reverse 0, Sideways 364, N/A 0)
-- Ongoing (<24h): 18
+- Ongoing (<24h): 24
 - TP rate: 60.0% decided (TP/(TP+SL)) · 51.7% pointwise (excl N/A)
 
 ## Shadow Journal FULL (historical 12.05–12.06)
@@ -51,6 +51,12 @@ Generated: 2027-01-01T06:00:01Z
 ## Last 50 signals (live)
 | # | Date | Time | Ticker | Side | Финал | Conf |
 |---|------|------|--------|------|-------|------|
+| 2650 | 01.01 | 14:34 | INJUSDT | LONG | ongoing | осторожно 61% |
+| 2649 | 01.01 | 12:11 | LITEUSDT | SHORT | ongoing | осторожно 70% |
+| 2648 | 01.01 | 12:06 | SOLUSDT | LONG | ongoing | осторожно 62% |
+| 2647 | 01.01 | 12:04 | ZENUSDT | LONG | ongoing | осторожно 61% |
+| 2646 | 01.01 | 10:03 | MONUSDT | SHORT | ongoing | осторожно 71% |
+| 2645 | 01.01 | 09:03 | MINAUSDT | LONG | ongoing | осторожно 61% |
 | 2644 | 01.01 | 08:06 | QNTUSDT | SHORT | ongoing | осторожно 71% |
 | 2643 | 01.01 | 07:11 | BTCUSDT | SHORT | ongoing | осторожно 74% |
 | 2642 | 01.01 | 07:08 | LINKUSDT | SHORT | ongoing | осторожно 64% |
@@ -95,17 +101,11 @@ Generated: 2027-01-01T06:00:01Z
 | 2603 | 29.12 | 21:36 | ZHIPUUSDT | SHORT | TP_clean | осторожно 65% |
 | 2602 | 29.12 | 21:35 | IRENUSDT | SHORT | TP_clean | осторожно 70% |
 | 2601 | 29.12 | 19:05 | SAHARAUSDT | SHORT | TP_clean | осторожно 71% |
-| 2600 | 29.12 | 18:31 | BARDUSDT | LONG | TP_clean | осторожно 67% |
-| 2599 | 29.12 | 13:03 | TAOUSDT | SHORT | TP_clean | осторожно 69% |
-| 2598 | 29.12 | 10:31 | KMNOUSDT | LONG | SL_clean | осторожно 61% |
-| 2597 | 29.12 | 06:34 | AAOIUSDT | SHORT | TP_clean | осторожно 64% |
-| 2596 | 29.12 | 05:07 | ZHIPUUSDT | SHORT | SL_clean | осторожно 62% |
-| 2595 | 29.12 | 04:35 | IDOLUSDT | SHORT | SL_clean | осторожно 62% |
 
 ## Cron jobs
 - mmscan-daily-closer: next run 2027-01-02 03:00 UTC
-- mmscan-hourly-backfill: next run 2027-01-01 06:30 UTC
-- mmscan-snapshot: next run 2027-01-01 12:00 UTC
+- mmscan-hourly-backfill: next run 2027-01-01 12:30 UTC
+- mmscan-snapshot: next run 2027-01-01 18:00 UTC
 
 ## Pending items (для PM)
 - 4 REAL FLAG: ETHFI #132, TIA #137, POL #271, KERNEL #361
