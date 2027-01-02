@@ -1,35 +1,35 @@
 # MM Scan Shadow Snapshot
-Generated: 2027-01-02T00:00:01Z
+Generated: 2027-01-02T06:00:01Z
 
 ## Listener Health
 - systemd status: **active**
 - MainPID: 3053496
-- Uptime: 947.0h (active since Mon 2026-11-23 12:58:26 UTC)
-- Last signal: 2027-01-01T20:32:47+0000 (#2654 AEROUSDT SHORT, ongoing)
+- Uptime: 953.0h (active since Mon 2026-11-23 12:58:26 UTC)
+- Last signal: 2027-01-02T05:39:00+0000 (#2656 MUSDT SHORT, ongoing)
 - Auto-restarts (since unit start): 12
 
-## Health 24h (window: 2027-01-01T00:00:01Z → 2027-01-02T00:00:01Z)
-- New signals: 17 (LONG 5 / SHORT 12)
+## Health 24h (window: 2027-01-01T06:00:01Z → 2027-01-02T06:00:01Z)
+- New signals: 12 (LONG 5 / SHORT 7)
 - Closed: 0 (TP 0, SL 0, SL→rev 0, Sideways 0, N/A 0)
-- Ongoing: 17
+- Ongoing: 12
 - TP rate 24h: n/a (<6 closed)
-- Listener uptime: 947.0h, restarts: 12
-- Last closer: 2027-01-02T00:00:00Z
-- Last backfill: 2027-01-02T00:00:00Z
-- Anomalies: listener рестартов: 12; ongoing >24h без закрытия: 11
+- Listener uptime: 953.0h, restarts: 12
+- Last closer: 2027-01-02T03:00:40Z
+- Last backfill: 2027-01-02T05:30:03Z
+- Anomalies: listener рестартов: 12; ongoing >24h без закрытия: 5
 
-## Health 7d (window: 2026-12-26T00:00:01Z → 2027-01-02T00:00:01Z)
+## Health 7d (window: 2026-12-26T06:00:01Z → 2027-01-02T06:00:01Z)
 - New signals: 79 (~11.3/day)
-- Closed: 51 (TP 15, SL 25, SL→rev 0, Sideways 11, N/A 0)
-- Ongoing: 28
-- TP rate 7d: 37.5%
+- Closed: 62 (TP 19, SL 28, SL→rev 0, Sideways 15, N/A 0)
+- Ongoing: 17
+- TP rate 7d: 40.4%
 - Listener uptime 7d: 100.0% (continuous since unit start)
 
 ## Shadow Journal Live
-- Total signals: 2654
-- Closed: 2626 (TP_clean 1358, SL_clean 904, SL→reverse 0, Sideways 364, N/A 0)
-- Ongoing (<24h): 28
-- TP rate: 60.0% decided (TP/(TP+SL)) · 51.7% pointwise (excl N/A)
+- Total signals: 2656
+- Closed: 2639 (TP_clean 1362, SL_clean 908, SL→reverse 0, Sideways 369, N/A 0)
+- Ongoing (<24h): 17
+- TP rate: 60.0% decided (TP/(TP+SL)) · 51.6% pointwise (excl N/A)
 
 ## Shadow Journal FULL (historical 12.05–12.06)
 - Total: 761
@@ -51,6 +51,8 @@ Generated: 2027-01-02T00:00:01Z
 ## Last 50 signals (live)
 | # | Date | Time | Ticker | Side | Финал | Conf |
 |---|------|------|--------|------|-------|------|
+| 2656 | 02.01 | 08:39 | MUSDT | SHORT | ongoing | осторожно 76% |
+| 2655 | 02.01 | 07:34 | DOTUSDT | SHORT | ongoing | осторожно 60% |
 | 2654 | 01.01 | 23:32 | AEROUSDT | SHORT | ongoing | осторожно 60% |
 | 2653 | 01.01 | 22:36 | APTUSDT | SHORT | ongoing | осторожно 62% |
 | 2652 | 01.01 | 19:35 | RIVERUSDT | SHORT | ongoing | осторожно 67% |
@@ -66,19 +68,19 @@ Generated: 2027-01-02T00:00:01Z
 | 2642 | 01.01 | 07:08 | LINKUSDT | SHORT | ongoing | осторожно 64% |
 | 2641 | 01.01 | 06:09 | AAVEUSDT | SHORT | ongoing | осторожно 66% |
 | 2640 | 01.01 | 06:07 | CRWVUSDT | SHORT | ongoing | осторожно 60% |
-| 2639 | 01.01 | 05:05 | PANWUSDT | SHORT | ongoing | осторожно 64% |
-| 2638 | 01.01 | 04:06 | BCHUSDT | SHORT | ongoing | осторожно 64% |
-| 2637 | 01.01 | 02:33 | ARBUSDT | SHORT | ongoing | осторожно 60% |
-| 2636 | 01.01 | 02:11 | LITEUSDT | SHORT | ongoing | осторожно 62% |
-| 2635 | 01.01 | 02:10 | NBISUSDT | SHORT | ongoing | осторожно 61% |
-| 2634 | 01.01 | 02:09 | BNBUSDT | SHORT | ongoing | осторожно 66% |
-| 2633 | 01.01 | 02:02 | REDUSDT | LONG | ongoing | осторожно 60% |
-| 2632 | 31.12 | 18:01 | ACUUSDT | LONG | ongoing | осторожно 67% |
-| 2631 | 31.12 | 16:03 | SANDUSDT | LONG | ongoing | осторожно 61% |
-| 2630 | 31.12 | 15:09 | ORCLUSDT | SHORT | ongoing | осторожно 62% |
-| 2629 | 31.12 | 14:39 | AVGOUSDT | SHORT | ongoing | осторожно 67% |
-| 2628 | 31.12 | 11:02 | ZKPUSDT | LONG | ongoing | осторожно 67% |
-| 2627 | 31.12 | 10:38 | AIOUSDT | LONG | ongoing | осторожно 75% |
+| 2639 | 01.01 | 05:05 | PANWUSDT | SHORT | Sideways | осторожно 64% |
+| 2638 | 01.01 | 04:06 | BCHUSDT | SHORT | TP_clean | осторожно 64% |
+| 2637 | 01.01 | 02:33 | ARBUSDT | SHORT | TP_clean | осторожно 60% |
+| 2636 | 01.01 | 02:11 | LITEUSDT | SHORT | Sideways | осторожно 62% |
+| 2635 | 01.01 | 02:10 | NBISUSDT | SHORT | Sideways | осторожно 61% |
+| 2634 | 01.01 | 02:09 | BNBUSDT | SHORT | TP_clean | осторожно 66% |
+| 2633 | 01.01 | 02:02 | REDUSDT | LONG | SL_clean | осторожно 60% |
+| 2632 | 31.12 | 18:01 | ACUUSDT | LONG | SL_clean | осторожно 67% |
+| 2631 | 31.12 | 16:03 | SANDUSDT | LONG | SL_clean | осторожно 61% |
+| 2630 | 31.12 | 15:09 | ORCLUSDT | SHORT | Sideways | осторожно 62% |
+| 2629 | 31.12 | 14:39 | AVGOUSDT | SHORT | Sideways | осторожно 67% |
+| 2628 | 31.12 | 11:02 | ZKPUSDT | LONG | SL_clean | осторожно 67% |
+| 2627 | 31.12 | 10:38 | AIOUSDT | LONG | TP_clean | осторожно 75% |
 | 2626 | 31.12 | 03:38 | LITUSDT | SHORT | SL_clean | осторожно 77% |
 | 2625 | 31.12 | 02:06 | SKHYUSDT | SHORT | Sideways | осторожно 68% |
 | 2624 | 30.12 | 23:38 | FIGHTUSDT | SHORT | TP_clean | осторожно 66% |
@@ -99,13 +101,11 @@ Generated: 2027-01-02T00:00:01Z
 | 2609 | 30.12 | 07:05 | BMNRUSDT | SHORT | SL_clean | осторожно 62% |
 | 2608 | 30.12 | 05:07 | VVVUSDT | LONG | SL_clean | осторожно 61% |
 | 2607 | 30.12 | 02:34 | DIAUSDT | LONG | TP_clean | осторожно 67% |
-| 2606 | 30.12 | 02:08 | BEUSDT | SHORT | SL_clean | осторожно 62% |
-| 2605 | 29.12 | 23:06 | VVVUSDT | LONG | SL_clean | осторожно 62% |
 
 ## Cron jobs
-- mmscan-daily-closer: next run 2027-01-02 03:00 UTC
-- mmscan-hourly-backfill: next run 2027-01-02 00:30 UTC
-- mmscan-snapshot: next run 2027-01-02 06:00 UTC
+- mmscan-daily-closer: next run 2027-01-03 03:00 UTC
+- mmscan-hourly-backfill: next run 2027-01-02 06:30 UTC
+- mmscan-snapshot: next run 2027-01-02 12:00 UTC
 
 ## Pending items (для PM)
 - 4 REAL FLAG: ETHFI #132, TIA #137, POL #271, KERNEL #361
